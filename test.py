@@ -1,5 +1,4 @@
 from main import dish_fetch
-
 # Test 1
 def test_trivia_fetch_returns_dict():
     result = dish_fetch(1)
